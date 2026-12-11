@@ -14,7 +14,7 @@
 # limitations under the License.
 
 project('nvidia-egl-wayland2', 'c',
-  version : '1.0.3',
+  version : '1.0.4',
   default_options : ['c_std=gnu99'],
 )
 
